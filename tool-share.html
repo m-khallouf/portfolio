@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tool Share — Mohamad Khallouf</title>
+  <meta name="description" content="Tool Share: A Flutter marketplace for lending and borrowing tools instead of buying them. A project by Mohamad Khallouf.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (sessionStorage.getItem('sky') === 'night') document.documentElement.classList.add('night');</script>
+  <script src="js/landscape.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="sky">
+  <button class="orb" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+  <header>
+    <nav class="bar" aria-label="Main">
+      <a class="action" href="index.html">Mohamad Khallouf</a>
+      <span class="links">
+        <a class="action" href="index.html#work">Work</a>
+        <a class="action" href="about.html">About</a>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <section class="intro grid">
+        <div class="in">
+          <h1 class="lead">Tool Share</h1>
+          <p class="lead">A Flutter marketplace for lending and borrowing tools instead of buying them.</p>
+        </div>
+        <div class="facts in" style="--d:.25s">
+          <dl class="rows">
+            <div class="row"><dt>Type</dt><dd>Mobile app</dd></div>
+            <div class="row"><dt>Framework</dt><dd>Flutter</dd></div>
+            <div class="row"><dt>Code</dt><dd>Dart</dd></div>
+            <div class="row"><dt>Year</dt><dd>2024</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="action" href="https://github.com/m-khallouf/tool_share">View on GitHub</a>
+            <button class="action pause" type="button">Pause motion</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="footage in" style="--d:.4s">
+        <div class="mat strip">
+          <span class="shot phone">
+            <img src="images/tool-profile.png" alt="Empty profile page with a button to publish an ad" width="376" height="802">
+            <video src="videos/tool.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+          </span>
+          <span class="shot phone">
+            <img src="images/tool-home.png" alt="Home page with search, categories and one listing" width="376" height="802">
+          </span>
+          <span class="shot phone">
+            <img src="images/tool-ad.png" alt="An ad for a cordless drill, with availability and price" width="376" height="802">
+          </span>
+          <span class="shot phone">
+            <img src="images/tool-dark.png" alt="The same ad as its owner sees it, in dark mode" width="376" height="802">
+          </span>
+        </div>
+      </div>
+
+      <section class="question block grid">
+        <h2 class="left lead">Why buy a drill you'll use twice a year?</h2>
+        <p class="right text">Tool Share is a digital marketplace where people list tools they own and others find and borrow them — saving money and resources. It is aimed at DIYers, tradespeople, small businesses and hobbyists. The app has a search screen with available tools, detail pages, a filter page for price and availability, and a menu for managing your own listings.</p>
+      </section>
+
+      <section class="block grid">
+        <h2 class="left lead">Everything here was new to me.</h2>
+        <ul class="right pairs">
+          <li><h3>Flutter &amp; Dart</h3><p>My first Flutter app — widgets, layouts and Dart.</p></li>
+          <li><h3>Cross-platform</h3><p>One codebase targeting Android, iOS and desktop.</p></li>
+          <li><h3>UX from scratch</h3><p>Defining the audience, first sketches and the user flow.</p></li>
+          <li><h3>Search &amp; filters</h3><p>Finding tools by price and availability.</p></li>
+          <li><h3>Navigation</h3><p>Moving between search, detail, filter and settings screens.</p></li>
+        </ul>
+      </section>
+
+      <section class="block grid">
+        <h2 class="left lead">Challenges</h2>
+        <ul class="right pairs">
+          <li><h3>From idea to user flow</h3><p>Turning a concept into concrete screens: search, details, filters and your own listings.</p></li>
+          <li><h3>Two kinds of users</h3><p>Designing for people who lend and people who borrow, in the same app.</p></li>
+          <li><h3>Filters that stay simple</h3><p>Useful filtering without overwhelming a casual user.</p></li>
+          <li><h3>One codebase, many platforms</h3><p>Learning how Flutter adapts a single project to phones and desktops.</p></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <div class="dusk" aria-hidden="true"><canvas></canvas></div>
+  <footer class="opposite">
+    <a class="next grid" href="adversarial-ai.html">
+      <span class="left">
+        <span class="up">Next project</span>
+        <span class="lead"><span class="name">Adversarial AI</span></span>
+        <span class="text">How well does a language model hold up when the input is built to trick it?</span>
+      </span>
+      <span class="picture">
+        <span class="shot">
+          <img src="images/adversarial-run.png" alt="Adversarial AI dashboard running an AdvGLUE benchmark, with results streaming in live" width="900" height="440" loading="lazy">
+          <video src="videos/adversarial.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+        </span>
+      </span>
+    </a>
+    <div class="land" data-land="end">
+      <button class="sun" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+      <canvas></canvas>
+      <div class="cat"><svg viewBox="0 0 88 42" aria-hidden="true"><path fill="currentColor" d="M7 40C2.8 35 2.6 27 8.2 21.6L8.4 11.4C8.4 9.8 10 9.3 11.1 10.4L16.4 15.6C18.6 15.1 21 15.1 23.2 15.6L28.4 10.6C29.5 9.6 31 10 31.1 11.6L31.3 16.4C37.6 9.6 46.4 5.4 56 6.6C71 8.4 82.4 20 82.8 32C82.9 36 81.8 38.6 80 40Z"/><g fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round"><path d="M77 33.6C66 38.4 50 38 38 33.4"/><path d="M12.6 27.4C14 28.7 15.8 28.7 17.2 27.4M22.4 27.4C23.8 28.7 25.6 28.7 27 27.4"/></g></svg></div>
+      <div class="last"><span>© 2026 Mohamad Khallouf</span><a class="action" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
