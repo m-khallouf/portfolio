@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adversarial AI — Mohamad Khallouf</title>
+  <meta name="description" content="Adversarial AI: an automated framework for stress-testing language models against the AdvGLUE benchmark. A case study by Mohamad Khallouf.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (sessionStorage.getItem('sky') === 'night') document.documentElement.classList.add('night');</script>
+  <script src="js/landscape.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="sky">
+  <button class="orb" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+  <header>
+    <nav class="bar" aria-label="Main">
+      <a class="action" href="index.html">Mohamad Khallouf</a>
+      <span class="links">
+        <a class="action" href="index.html#work">Work</a>
+        <a class="action" href="about.html">About</a>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <section class="intro grid">
+        <div class="in">
+          <h1 class="lead">Adversarial AI</h1>
+          <p class="lead">An automated framework for stress-testing language models with adversarial prompts — and watching every answer arrive, live.</p>
+        </div>
+        <div class="facts in" style="--d:.25s">
+          <dl class="rows">
+            <div class="row"><dt>Type</dt><dd>Research &amp; testing tool</dd></div>
+            <div class="row"><dt>Stack</dt><dd>React · FastAPI · Ollama</dd></div>
+            <div class="row"><dt>Benchmark</dt><dd>AdvGLUE</dd></div>
+            <div class="row"><dt>Year</dt><dd>2025–2026</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="action" href="https://github.com/m-khallouf/adversial_ai">View on GitHub</a>
+            <button class="action pause" type="button">Pause motion</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="footage in" style="--d:.4s">
+        <div class="mat">
+          <span class="shot" style="--w:1000px">
+            <img src="images/adversarial-run.png" alt="Adversarial AI dashboard running an AdvGLUE benchmark, with results streaming in live" width="900" height="440">
+            <video src="videos/adversarial.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+          </span>
+        </div>
+      </div>
+
+      <section class="question block grid">
+        <h2 class="left lead">How well does a language model hold up when the input is built to trick it?</h2>
+        <p class="right text">The framework runs local models through AdvGLUE — adversarially perturbed versions of standard language tasks. You pick a dataset and a model in the dashboard; the backend sends each prompt through an Ollama-powered RAG chatbot or any OpenAI-compatible endpoint, scores the response, and streams the result straight back.</p>
+      </section>
+
+      <div class="block-title grid">
+        <h2 class="left lead">Pick a dataset. Pick a model. Watch every answer stream in.</h2>
+      </div>
+
+      <div class="block grid">
+        <div class="column">
+          <figure class="pic" style="--n:0">
+            <span class="shot">
+              <img src="images/adversarial-config.png" alt="The test configuration: provider, model and test type" width="900" height="440" loading="lazy">
+            </span>
+            <figcaption>The test configuration: provider, model and test type</figcaption>
+          </figure>
+          <figure class="pic" style="--w:74%; --x:26%; --n:2">
+            <span class="shot">
+              <img src="images/adversarial-results.png" alt="Accuracy across the run" width="900" height="440" loading="lazy">
+            </span>
+            <figcaption>Accuracy across the run</figcaption>
+          </figure>
+        </div>
+        <div class="column">
+          <figure class="pic" style="--n:1">
+            <span class="shot">
+              <img src="images/adversarial-run.png" alt="Results streaming in" width="900" height="440" loading="lazy">
+            </span>
+            <figcaption>Results streaming in</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <figure class="block grid">
+        <figcaption class="left text">Each scored answer streams straight back to the dashboard.</figcaption>
+        <ol class="right path">
+          <li>Dashboard<br><span class="muted">React</span></li>
+          <li>API<br><span class="muted">FastAPI</span></li>
+          <li>Chatbot<br><span class="muted">RAG</span></li>
+          <li>Model<br><span class="muted">Ollama</span></li>
+        </ol>
+      </figure>
+
+      <section class="block grid">
+        <h2 class="left lead">Everything here was new to me.</h2>
+        <ul class="right pairs">
+          <li><h3>React 19 &amp; Vite</h3><p>Building a full dashboard: pages, components, hooks and an API client.</p></li>
+          <li><h3>FastAPI &amp; Pydantic</h3><p>Designing REST endpoints, schemas and services in Python.</p></li>
+          <li><h3>Server-Sent Events</h3><p>Streaming each result to the browser the moment it is ready.</p></li>
+          <li><h3>Local LLMs with Ollama</h3><p>Running models on my own machine and routing prompts through a RAG chatbot.</p></li>
+          <li><h3>Adversarial NLP</h3><p>How AdvGLUE perturbs language tasks — and how models get fooled.</p></li>
+          <li><h3>Automation</h3><p>Selenium browser automation and a shell script that starts every service.</p></li>
+        </ul>
+      </section>
+
+      <section class="block grid">
+        <h2 class="left lead">Challenges</h2>
+        <ul class="right pairs">
+          <li><h3>Streaming instead of waiting</h3><p>Turning a long blocking run into a stream of results that render live, one prompt at a time.</p></li>
+          <li><h3>Four services, one command</h3><p>Frontend, backend, chatbot and Ollama each run on their own port; one launcher had to start them all in order.</p></li>
+          <li><h3>Scoring free-text answers</h3><p>Models answer in sentences, not labels — every response had to be mapped back to a label before it could be scored.</p></li>
+          <li><h3>From CLI to dashboard</h3><p>Rebuilding a Selenium-driven command-line tool as a proper web application without losing what already worked.</p></li>
+        </ul>
+      </section>
+
+      <div class="block-title grid">
+        <h2 class="left lead">This project won the RAFI Award.</h2>
+      </div>
+
+      <div class="block grid">
+        <div class="column">
+          <figure class="pic" style="--n:0">
+            <span class="shot">
+              <img src="images/rafi-cheque.jpg" alt="RAFI Award cheque for 1,000 euros, made out to Mohamad Khallouf" width="1600" height="1128" loading="lazy">
+            </span>
+            <figcaption>The prize: 1,000 euros</figcaption>
+          </figure>
+        </div>
+        <div class="column">
+          <figure class="pic" style="--n:1">
+            <span class="shot">
+              <img src="images/rafi-certificate.jpg" alt="RAFI Award certificate for Mohamad Khallouf, for developing a testing framework for chatbot web applications" width="1100" height="1600" loading="lazy">
+            </span>
+            <figcaption>The certificate, 8 May 2026</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <div class="dusk" aria-hidden="true"><canvas></canvas></div>
+  <footer class="opposite">
+    <a class="next grid" href="shepherds-duty.html">
+      <span class="left">
+        <span class="up">Next project</span>
+        <span class="lead"><span class="name">Shepherd's Duty</span></span>
+        <span class="text">Can a few simple rules make a flock feel alive?</span>
+      </span>
+      <span class="picture">
+        <span class="shot">
+          <img src="images/shepherd-title.png" alt="Shepherd's Duty title screen: a sheepdog and its flock on a hillside under a violet sky" width="800" height="450" loading="lazy">
+          <video src="videos/shepherd.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+        </span>
+      </span>
+    </a>
+    <div class="land" data-land="end">
+      <button class="sun" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+      <canvas></canvas>
+      <div class="cat"><svg viewBox="0 0 88 42" aria-hidden="true"><path fill="currentColor" d="M7 40C2.8 35 2.6 27 8.2 21.6L8.4 11.4C8.4 9.8 10 9.3 11.1 10.4L16.4 15.6C18.6 15.1 21 15.1 23.2 15.6L28.4 10.6C29.5 9.6 31 10 31.1 11.6L31.3 16.4C37.6 9.6 46.4 5.4 56 6.6C71 8.4 82.4 20 82.8 32C82.9 36 81.8 38.6 80 40Z"/><g fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round"><path d="M77 33.6C66 38.4 50 38 38 33.4"/><path d="M12.6 27.4C14 28.7 15.8 28.7 17.2 27.4M22.4 27.4C23.8 28.7 25.6 28.7 27 27.4"/></g></svg></div>
+      <div class="last"><span>© 2026 Mohamad Khallouf</span><a class="action" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
