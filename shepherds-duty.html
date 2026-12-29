@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shepherd's Duty — Mohamad Khallouf</title>
+  <meta name="description" content="Shepherd's Duty: A 2D strategy game about herding a flock to safety before nightfall — while wolves with minds of their own hunt it down. A project by Mohamad Khallouf.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (sessionStorage.getItem('sky') === 'night') document.documentElement.classList.add('night');</script>
+  <script src="js/landscape.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="sky">
+  <button class="orb" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+  <header>
+    <nav class="bar" aria-label="Main">
+      <a class="action" href="index.html">Mohamad Khallouf</a>
+      <span class="links">
+        <a class="action" href="index.html#work">Work</a>
+        <a class="action" href="about.html">About</a>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <section class="intro grid">
+        <div class="in">
+          <h1 class="lead">Shepherd's Duty</h1>
+          <p class="lead">A 2D strategy game about herding a flock to safety before nightfall — while wolves with minds of their own hunt it down.</p>
+        </div>
+        <div class="facts in" style="--d:.25s">
+          <dl class="rows">
+            <div class="row"><dt>Type</dt><dd>2D strategy game</dd></div>
+            <div class="row"><dt>Engine</dt><dd>Unity</dd></div>
+            <div class="row"><dt>Code</dt><dd>C#, ShaderLab, HLSL</dd></div>
+            <div class="row"><dt>Year</dt><dd>2026</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="action" href="https://github.com/m-khallouf/shepherds_duty">View on GitHub</a>
+            <button class="action pause" type="button">Pause motion</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="footage in" style="--d:.4s">
+        <div class="mat">
+          <span class="shot">
+            <img src="images/shepherd-title.png" alt="Shepherd's Duty title screen: a sheepdog and its flock on a hillside under a violet sky" width="800" height="450">
+            <video src="videos/shepherd.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+          </span>
+        </div>
+      </div>
+
+      <section class="question block grid">
+        <h2 class="left lead">Can a few simple rules make a flock feel alive?</h2>
+        <p class="right text">You play the shepherd: round sheep up inside a herding radius, bark to move them or scare wolves off, drag the stubborn ones, and get as many as possible into the barn before time runs out. A day/night cycle changes how the wolves behave, and a three-star rating rewards every sheep you save.</p>
+      </section>
+
+      <div class="block grid">
+        <div class="column">
+          <figure class="pic" style="--n:0">
+            <span class="shot">
+              <img src="images/shepherd-field.png" alt="Rounding up the flock by the pond" width="800" height="450" loading="lazy">
+            </span>
+            <figcaption>Rounding up the flock by the pond</figcaption>
+          </figure>
+          <figure class="pic" style="--w:74%; --x:26%; --n:2">
+            <span class="shot">
+              <img src="images/shepherd-levels.png" alt="Level select: meadow, forest and cornfield" width="800" height="450" loading="lazy">
+            </span>
+            <figcaption>Level select: meadow, forest and cornfield</figcaption>
+          </figure>
+        </div>
+        <div class="column">
+          <figure class="pic" style="--n:1">
+            <span class="shot">
+              <img src="images/shepherd-goal.png" alt="The goal, before a level starts" width="800" height="450" loading="lazy">
+            </span>
+            <figcaption>The goal, before a level starts</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <section class="block grid">
+        <h2 class="left lead">Everything here was new to me.</h2>
+        <ul class="right pairs">
+          <li><h3>Unity &amp; C#</h3><p>My first full game in Unity — scenes, prefabs, components and the editor workflow.</p></li>
+          <li><h3>Game AI</h3><p>State-based behaviour for sheep and wolves: wander, graze, flee, hunt, hide.</p></li>
+          <li><h3>Pathfinding</h3><p>Wolves that find their way to a target while steering around obstacles.</p></li>
+          <li><h3>Shaders</h3><p>Writing ShaderLab and HLSL for the look of the world and the day/night shift.</p></li>
+          <li><h3>Game systems</h3><p>Timers, wave spawning, a barn counter and a three-star rating.</p></li>
+          <li><h3>Game UI</h3><p>Main menu, level select and a HUD that keeps the player informed.</p></li>
+        </ul>
+      </section>
+
+      <section class="block grid">
+        <h2 class="left lead">Challenges</h2>
+        <ul class="right pairs">
+          <li><h3>Making a flock feel like a flock</h3><p>Sheep had to react to the shepherd, to each other and to wolves at the same time — herding radius, fleeing and wandering all competing for control.</p></li>
+          <li><h3>Wolves that are smart, but beatable</h3><p>Target selection, dragging sheep away, hiding and respawning — tuned so a wolf feels dangerous without feeling unfair.</p></li>
+          <li><h3>Night changes everything</h3><p>The day/night cycle had to change both the visuals and the rules: more wolves, more spawns, more pressure.</p></li>
+          <li><h3>Balancing the clock</h3><p>Time limits, wave sizes and star thresholds took many play-throughs to land somewhere fun.</p></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <div class="dusk" aria-hidden="true"><canvas></canvas></div>
+  <footer class="opposite">
+    <a class="next grid" href="security-awareness.html">
+      <span class="left">
+        <span class="up">Next project</span>
+        <span class="lead"><span class="name">Security Awareness</span></span>
+        <span class="text">Security training people actually want to finish.</span>
+      </span>
+      <span class="picture">
+        <span class="shot">
+          <img src="images/security-board.png" alt="Security Awareness leaderboard, ranking players by quiz points, average score and perfect rounds" width="800" height="480" loading="lazy">
+          <video src="videos/security.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+        </span>
+      </span>
+    </a>
+    <div class="land" data-land="end">
+      <button class="sun" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+      <canvas></canvas>
+      <div class="cat"><svg viewBox="0 0 88 42" aria-hidden="true"><path fill="currentColor" d="M7 40C2.8 35 2.6 27 8.2 21.6L8.4 11.4C8.4 9.8 10 9.3 11.1 10.4L16.4 15.6C18.6 15.1 21 15.1 23.2 15.6L28.4 10.6C29.5 9.6 31 10 31.1 11.6L31.3 16.4C37.6 9.6 46.4 5.4 56 6.6C71 8.4 82.4 20 82.8 32C82.9 36 81.8 38.6 80 40Z"/><g fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round"><path d="M77 33.6C66 38.4 50 38 38 33.4"/><path d="M12.6 27.4C14 28.7 15.8 28.7 17.2 27.4M22.4 27.4C23.8 28.7 25.6 28.7 27 27.4"/></g></svg></div>
+      <div class="last"><span>© 2026 Mohamad Khallouf</span><a class="action" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
