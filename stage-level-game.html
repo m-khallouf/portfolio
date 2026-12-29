@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stage Level Game — Mohamad Khallouf</title>
+  <meta name="description" content="Stage Level Game: A 2D platformer built with MonoGame: grab the key, open the door, move on to the next stage. A project by Mohamad Khallouf.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (sessionStorage.getItem('sky') === 'night') document.documentElement.classList.add('night');</script>
+  <script src="js/landscape.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="sky">
+  <button class="orb" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+  <header>
+    <nav class="bar" aria-label="Main">
+      <a class="action" href="index.html">Mohamad Khallouf</a>
+      <span class="links">
+        <a class="action" href="index.html#work">Work</a>
+        <a class="action" href="about.html">About</a>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <section class="intro grid">
+        <div class="in">
+          <h1 class="lead">Stage Level Game</h1>
+          <p class="lead">A 2D platformer built with MonoGame: grab the key, open the door, move on to the next stage.</p>
+        </div>
+        <div class="facts in" style="--d:.25s">
+          <dl class="rows">
+            <div class="row"><dt>Type</dt><dd>2D platformer</dd></div>
+            <div class="row"><dt>Framework</dt><dd>MonoGame</dd></div>
+            <div class="row"><dt>Code</dt><dd>C#</dd></div>
+            <div class="row"><dt>Year</dt><dd>2025</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="action" href="https://github.com/m-khallouf/stage_level_game">View on GitHub</a>
+            <button class="action pause" type="button">Pause motion</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="footage in" style="--d:.4s">
+        <div class="mat">
+          <span class="shot">
+            <img src="images/stage-lava.png" alt="Stage Level Game: the player stands on a stone block above lava, with a key to reach and a door in the corner" width="800" height="450">
+            <video src="videos/stage.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+          </span>
+        </div>
+      </div>
+
+      <section class="question block grid">
+        <h2 class="left lead">My first game — from an empty window to a playable level.</h2>
+        <p class="right text">The player moves and jumps through a stage, collects a key and opens the door to progress. A game manager runs the main loop, screens and levels; an event-driven input manager turns mouse clicks and key presses into events the rest of the game can subscribe to.</p>
+      </section>
+
+      <div class="block grid">
+        <div class="column">
+          <figure class="pic" style="--n:0">
+            <span class="shot">
+              <img src="images/stage-spikes.png" alt="A key, a door and spikes" width="800" height="450" loading="lazy">
+            </span>
+            <figcaption>A key, a door and spikes</figcaption>
+          </figure>
+          <figure class="pic" style="--w:74%; --x:26%; --n:2">
+            <span class="shot">
+              <img src="images/stage-lava.png" alt="A key, a door and lava" width="800" height="450" loading="lazy">
+            </span>
+            <figcaption>A key, a door and lava</figcaption>
+          </figure>
+        </div>
+        <div class="column">
+          <figure class="pic" style="--n:1">
+            <span class="shot">
+              <img src="images/stage-skins.png" alt="Choosing a skin" width="800" height="450" loading="lazy">
+            </span>
+            <figcaption>Choosing a skin</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <section class="block grid">
+        <h2 class="left lead">Everything here was new to me.</h2>
+        <ul class="right pairs">
+          <li><h3>MonoGame</h3><p>The update and draw loop, content loading and screen resolution.</p></li>
+          <li><h3>C# events</h3><p>An event-driven input manager that decouples input from game logic.</p></li>
+          <li><h3>Platformer movement</h3><p>Running, jumping and gravity that respond to the keyboard.</p></li>
+          <li><h3>Game state</h3><p>Moving between the main menu, level select and stages.</p></li>
+          <li><h3>Interactables</h3><p>Keys and doors with simple, readable rules.</p></li>
+        </ul>
+      </section>
+
+      <section class="block grid">
+        <h2 class="left lead">Challenges</h2>
+        <ul class="right pairs">
+          <li><h3>A jump that feels right</h3><p>Gravity, jump height and timing had to feel responsive rather than floaty.</p></li>
+          <li><h3>Keeping input separate</h3><p>Using C# events so menus and gameplay react to input without being tangled together.</p></li>
+          <li><h3>Managing screens and levels</h3><p>One game manager switching cleanly between menus and stages.</p></li>
+          <li><h3>Building for more levels</h3><p>Structuring stages so new ones can be added without rewriting the game.</p></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <div class="dusk" aria-hidden="true"><canvas></canvas></div>
+  <footer class="opposite">
+    <a class="next grid" href="tool-share.html">
+      <span class="left">
+        <span class="up">Next project</span>
+        <span class="lead"><span class="name">Tool Share</span></span>
+        <span class="text">Why buy a drill you'll use twice a year?</span>
+      </span>
+      <span class="picture">
+        <span class="phones">
+          <span class="shot phone">
+            <img src="images/tool-home.png" alt="Tool Share on a phone: the home page with search and a list of tools to borrow" width="376" height="802" loading="lazy">
+            <video src="videos/tool.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+          </span>
+          <span class="shot phone">
+            <img src="images/tool-dark.png" alt="Tool Share in dark mode: the owner's view of an ad, with edit and delete" width="376" height="802" loading="lazy">
+          </span>
+        </span>
+      </span>
+    </a>
+    <div class="land" data-land="end">
+      <button class="sun" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+      <canvas></canvas>
+      <div class="cat"><svg viewBox="0 0 88 42" aria-hidden="true"><path fill="currentColor" d="M7 40C2.8 35 2.6 27 8.2 21.6L8.4 11.4C8.4 9.8 10 9.3 11.1 10.4L16.4 15.6C18.6 15.1 21 15.1 23.2 15.6L28.4 10.6C29.5 9.6 31 10 31.1 11.6L31.3 16.4C37.6 9.6 46.4 5.4 56 6.6C71 8.4 82.4 20 82.8 32C82.9 36 81.8 38.6 80 40Z"/><g fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round"><path d="M77 33.6C66 38.4 50 38 38 33.4"/><path d="M12.6 27.4C14 28.7 15.8 28.7 17.2 27.4M22.4 27.4C23.8 28.7 25.6 28.7 27 27.4"/></g></svg></div>
+      <div class="last"><span>© 2026 Mohamad Khallouf</span><a class="action" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
