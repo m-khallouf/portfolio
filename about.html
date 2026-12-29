@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Mohamad Khallouf</title>
+  <meta name="description" content="About Mohamad Khallouf: background, approach, experience, education and tools.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (sessionStorage.getItem('sky') === 'night') document.documentElement.classList.add('night');</script>
+  <script src="js/landscape.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/about.js" defer></script>
+</head>
+<body class="sky">
+  <button class="orb" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+  <header>
+    <nav class="bar" aria-label="Main">
+      <a class="action" href="index.html">Mohamad Khallouf</a>
+      <span class="links">
+        <a class="action" href="index.html#work">Work</a>
+        <a class="action" href="about.html">About</a>
+        <a class="action" href="#contact">Contact</a>
+      </span>
+    </nav>
+  </header>
+
+  <main class="about">
+    <section class="intro grid" aria-label="Hello">
+      <div class="in">
+        <h1 class="lead">Hello — I'm Mohamad.</h1>
+        <p class="lead">A developer who learns by building — from <a class="link" href="shepherds-duty.html">wolf AI and shaders</a> to <a class="link" href="chat-server.html">sockets in C</a> and <a class="link" href="adversarial-ai.html">adversarial tests for language models</a>.</p>
+      </div>
+      <div class="photo portrait in" style="--d:.25s"><img src="images/portrait.jpg" alt="Mohamad Khallouf" width="527" height="896"></div>
+    </section>
+
+    <section aria-labelledby="security">
+      <div class="grid">
+        <div class="right">
+          <p class="text">Lately my focus has moved toward security and AI — <a class="link" href="adversarial-ai.html">testing how language models hold up</a> against adversarial input, and building <a class="link" href="security-awareness.html">tools that help people spot threats</a>.</p>
+          <ul class="pairs">
+            <li><h3>SC-500<br><span class="muted">Microsoft, studying now</span></h3><p><span class="ink">Implementing End-to-End Security Controls for Cloud and AI Workloads.</span> The exam behind Microsoft Certified: Cloud and AI Security Engineer Associate — identity protection, data security, AI model security and cloud threat defense.</p></li>
+            <li><h3>PEN-200<br><span class="muted">OffSec, studying now</span></h3><p><span class="ink">Penetration Testing with Kali Linux.</span> The course behind the OSCP+ — hands-on labs across web, Active Directory and privilege escalation, ending in a 24-hour proctored exam.</p></li>
+          </ul>
+        </div>
+        <figure class="fingerprint left">
+          <div role="img" aria-label="A fingerprint, drawn in fine lines"><canvas></canvas></div>
+          <figcaption>Not my real fingerprint btw.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="nerd">
+      <div class="grid">
+        <div class="right">
+          <p class="text">My GitHub reads like a sketchbook: games, servers, apps and security tools — each one built to understand something new.</p>
+          <p class="text">Games stay my playground: it's where I try out AI behaviour, procedural generation and shaders.</p>
+        </div>
+      </div>
+      <form class="compare grid" data-my-books="250">
+        <h3 class="left text">Think your library is bigger than mine? Let's find out.</h3>
+        <div class="right">
+          <label>How many books do you own?<br><input type="text" name="books" inputmode="numeric" maxlength="7" autocomplete="off" placeholder="0"></label>
+          <button class="action link" type="submit">Compare shelves</button>
+        </div>
+      </form>
+      <div class="shelves">
+        <div class="shelf"><svg data-your-shelf viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path/></svg></div>
+        <p class="shelf-label"><span>Your shelf</span><span class="muted" data-your-count>—</span></p>
+        <div class="shelf"><svg data-my-shelf viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path/></svg></div>
+        <p class="shelf-label"><span>My shelf</span><span class="muted" data-my-count>???</span></p>
+        <p class="text" data-verdict aria-live="polite">Type a number and hit compare. No judgement — well, a little.</p>
+        <a class="action link" href="https://www.linkedin.com/in/mohamad-khallouf/" data-recommend hidden>Send me a recommendation</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="cat">
+      <div class="grid">
+        <h2 class="left lead" id="cat">I have a cat.</h2>
+        
+      </div>
+      <div class="nap" role="img" aria-label="A sleeping cat, engraved in fine lines. It opens its eyes when you come close."><canvas></canvas></div>
+    </section>
+
+    <section aria-labelledby="approach">
+      <div class="grid">
+        <h2 class="left lead" id="approach">Three things I keep coming back to.</h2>
+        <div class="right">
+          <ul class="pairs">
+            <li><h3>Build to learn.</h3><p>Every repo starts with a question — how do wolves hunt, how do threads share a socket, how does a model break? Building is how I find out.</p></li>
+            <li><h3>Test the edges.</h3><p>Good software survives bad input — a chat server under simultaneous connections, or a language model under adversarial prompts.</p></li>
+            <li><h3>Sweat the feel.</h3><p>A game is only as good as it feels to play. The same goes for dashboards, forms and the transitions in between.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="record">
+      <section aria-labelledby="built">
+        <div class="grid">
+          <h2 class="left lead" id="built">Built, by year</h2>
+          <div class="right">
+            <ul class="pairs">
+              <li><h3>2026</h3><p><a class="link" href="shepherds-duty.html">Shepherd's Duty</a>, <a class="link" href="orc-invaders.html">Orc Invaders</a></p></li>
+              <li><h3>2025</h3><p><a class="link" href="adversarial-ai.html">Adversarial AI</a>, <a class="link" href="security-awareness.html">Security Awareness</a>, <a class="link" href="chat-server.html">Chat Server</a>, <a class="link" href="stage-level-game.html">Stage Level Game</a></p></li>
+              <li><h3>2024</h3><p><a class="link" href="tool-share.html">Tool Share</a></p></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="tools">
+        <div class="grid">
+          <h2 class="left lead" id="tools">Tools &amp; languages</h2>
+          <div class="right">
+            <ul class="pairs">
+              <li><h3>Code</h3><p>C#, C, JavaScript, Python, Dart, GDScript</p></li>
+              <li><h3>Engines</h3><p>Unity, Godot, MonoGame, HLSL shaders</p></li>
+              <li><h3>Web &amp; AI</h3><p>React, SolidJS, FastAPI, Express, SQLite, Flutter, Ollama</p></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="dusk" aria-hidden="true"><canvas></canvas></div>
+  <footer class="opposite" id="contact">
+    <div class="contact grid">
+      <div class="left">
+        <h2 class="lead">Open to new work.</h2>
+        <p class="text">Have a project, a role, or a game idea that needs building? My inbox is open — I reply within a few days.</p>
+      </div>
+      <ul class="right rows">
+        <li><a class="row" href="https://github.com/m-khallouf"><span>GitHub</span><span class="link">m-khallouf</span></a></li>
+        <li><a class="row" href="https://www.linkedin.com/in/mohamad-khallouf/"><span>LinkedIn</span><span class="link">Mohamad Khallouf</span></a></li>
+      </ul>
+    </div>
+    <div class="land" data-land="end">
+      <button class="sun" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+      <canvas></canvas>
+      <div class="cat"><svg viewBox="0 0 88 42" aria-hidden="true"><path fill="currentColor" d="M7 40C2.8 35 2.6 27 8.2 21.6L8.4 11.4C8.4 9.8 10 9.3 11.1 10.4L16.4 15.6C18.6 15.1 21 15.1 23.2 15.6L28.4 10.6C29.5 9.6 31 10 31.1 11.6L31.3 16.4C37.6 9.6 46.4 5.4 56 6.6C71 8.4 82.4 20 82.8 32C82.9 36 81.8 38.6 80 40Z"/><g fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round"><path d="M77 33.6C66 38.4 50 38 38 33.4"/><path d="M12.6 27.4C14 28.7 15.8 28.7 17.2 27.4M22.4 27.4C23.8 28.7 25.6 28.7 27 27.4"/></g></svg></div>
+      <div class="last"><span>© 2026 Mohamad Khallouf</span><a class="action" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
