@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chat Server — Mohamad Khallouf</title>
+  <meta name="description" content="Chat Server: A multi-threaded chat server in C with a GUI client — plus admin commands to kick users and pause or resume the room. A project by Mohamad Khallouf.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (sessionStorage.getItem('sky') === 'night') document.documentElement.classList.add('night');</script>
+  <script src="js/landscape.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="sky">
+  <button class="orb" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+  <header>
+    <nav class="bar" aria-label="Main">
+      <a class="action" href="index.html">Mohamad Khallouf</a>
+      <span class="links">
+        <a class="action" href="index.html#work">Work</a>
+        <a class="action" href="about.html">About</a>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <section class="intro grid">
+        <div class="in">
+          <h1 class="lead">Chat Server</h1>
+          <p class="lead">A multi-threaded chat server in C with a GUI client — plus admin commands to kick users and pause or resume the room.</p>
+        </div>
+        <div class="facts in" style="--d:.25s">
+          <dl class="rows">
+            <div class="row"><dt>Type</dt><dd>Network application</dd></div>
+            <div class="row"><dt>Code</dt><dd>C</dd></div>
+            <div class="row"><dt>Build</dt><dd>Make · CMake</dd></div>
+            <div class="row"><dt>Year</dt><dd>2025</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="action" href="https://github.com/m-khallouf/chat_server">View on GitHub</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="footage in" style="--d:.4s">
+        <div class="mat">
+          <span class="shot" style="--w:760px">
+            <img src="images/chat.png" alt="Chat client window: Sheldon and Leonard have joined the chat and Sheldon has written Hi!, with the list of current users on the right" width="1154" height="724">
+          </span>
+        </div>
+      </div>
+
+      <section class="question block grid">
+        <h2 class="left lead">How do many people talk through one program at the same time?</h2>
+        <p class="right text">Clients connect with a unique username and every message is relayed through the server to everyone else. A connection thread accepts new clients, each client gets its own thread, and a broadcast agent sends messages out. Connected users live in a doubly linked list, and an admin can /kick, /pause and /resume the chat.</p>
+      </section>
+
+      <section class="block grid">
+        <h2 class="left lead">Everything here was new to me.</h2>
+        <ul class="right pairs">
+          <li><h3>Socket programming</h3><p>Opening, accepting and managing TCP connections in C.</p></li>
+          <li><h3>Multithreading</h3><p>A thread per client, a connection thread and a broadcast agent.</p></li>
+          <li><h3>Synchronization</h3><p>Mutexes and semaphores to keep shared state safe.</p></li>
+          <li><h3>Data structures</h3><p>A doubly linked list to track users as they join and leave.</p></li>
+          <li><h3>Protocol design</h3><p>Defining and validating the messages client and server exchange.</p></li>
+          <li><h3>Build &amp; testing</h3><p>Make and CMake builds, and a script that stress-tests the server.</p></li>
+        </ul>
+      </section>
+
+      <section class="block grid">
+        <h2 class="left lead">Challenges</h2>
+        <ul class="right pairs">
+          <li><h3>Many clients at once</h3><p>Every client needed to send and receive at the same time without blocking the others.</p></li>
+          <li><h3>Race conditions</h3><p>Shared user lists and message queues had to be locked correctly — or the server would crash at random.</p></li>
+          <li><h3>Clean disconnects</h3><p>Users leave, crash or get kicked; each case had to free memory and update the list safely.</p></li>
+          <li><h3>Surviving bad input</h3><p>A test script fired invalid and simultaneous requests until the server handled them gracefully.</p></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <div class="dusk" aria-hidden="true"><canvas></canvas></div>
+  <footer class="opposite">
+    <a class="next grid" href="stage-level-game.html">
+      <span class="left">
+        <span class="up">Next project</span>
+        <span class="lead"><span class="name">Stage Level Game</span></span>
+        <span class="text">My first game — from an empty window to a playable level.</span>
+      </span>
+      <span class="picture">
+        <span class="shot">
+          <img src="images/stage-lava.png" alt="Stage Level Game: the player stands on a stone block above lava, with a key to reach and a door in the corner" width="800" height="450" loading="lazy">
+          <video src="videos/stage.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+        </span>
+      </span>
+    </a>
+    <div class="land" data-land="end">
+      <button class="sun" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+      <canvas></canvas>
+      <div class="cat"><svg viewBox="0 0 88 42" aria-hidden="true"><path fill="currentColor" d="M7 40C2.8 35 2.6 27 8.2 21.6L8.4 11.4C8.4 9.8 10 9.3 11.1 10.4L16.4 15.6C18.6 15.1 21 15.1 23.2 15.6L28.4 10.6C29.5 9.6 31 10 31.1 11.6L31.3 16.4C37.6 9.6 46.4 5.4 56 6.6C71 8.4 82.4 20 82.8 32C82.9 36 81.8 38.6 80 40Z"/><g fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round"><path d="M77 33.6C66 38.4 50 38 38 33.4"/><path d="M12.6 27.4C14 28.7 15.8 28.7 17.2 27.4M22.4 27.4C23.8 28.7 25.6 28.7 27 27.4"/></g></svg></div>
+      <div class="last"><span>© 2026 Mohamad Khallouf</span><a class="action" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
