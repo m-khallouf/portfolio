@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" role="img" aria-label="An ink-black road curving away into a paper-white horizon through pale contoured land, with the cat's kart in the foreground">
+<defs>
+<linearGradient id="w-ground" x1="0" y1="322" x2="0" y2="810" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ECE9E2"></stop><stop offset="1" stop-color="#D3CDC1"></stop></linearGradient>
+<linearGradient id="w-contour" x1="0" y1="350" x2="0" y2="810" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E4E0D7"></stop><stop offset="1" stop-color="#B4AC9D"></stop></linearGradient>
+<linearGradient id="w-edge" x1="0" y1="340" x2="0" y2="640" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F3F1EC" stop-opacity="0"></stop><stop offset="1" stop-color="#F3F1EC" stop-opacity="0.9"></stop></linearGradient>
+<linearGradient id="w-fog" x1="0" y1="230" x2="0" y2="490" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F3F1EC" stop-opacity="0"></stop><stop offset="0.35" stop-color="#F3F1EC" stop-opacity="0.94"></stop><stop offset="1" stop-color="#F3F1EC" stop-opacity="0"></stop></linearGradient>
+<linearGradient id="w-trail" x1="0" y1="732" x2="0" y2="810" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#C93A17" stop-opacity="0.95"></stop><stop offset="1" stop-color="#C93A17" stop-opacity="0.1"></stop></linearGradient>
+</defs>
+<rect width="1440" height="810" fill="#F3F1EC"></rect>
+<path d="M0 322 L0 300 C90 286 170 290 250 298 C340 306 400 282 500 280 C600 278 650 300 760 304 C860 308 930 276 1050 274 C1160 272 1220 296 1320 292 C1380 290 1420 284 1440 286 L1440 322 Z" fill="#D8D2C6"></path>
+<path d="M0 322 L0 310 C110 302 210 316 330 314 C450 312 500 300 600 306 C700 312 820 318 900 310 C1000 300 1080 312 1200 314 C1300 316 1380 306 1440 308 L1440 322 Z" fill="#CFC8BA"></path>
+<rect y="322" width="1440" height="488" fill="url(#w-ground)"></rect>
+<g fill="none" stroke="url(#w-contour)" stroke-width="1">
+<path d="M0 372 C160 360 300 380 470 368 S820 356 1000 372 S1300 362 1440 370"></path>
+<path d="M0 410 C140 396 280 428 440 412 S860 398 1040 420 S1320 404 1440 414"></path>
+<path d="M0 470 C120 450 250 490 400 470 S900 452 1080 482 S1330 456 1440 470"></path>
+<path d="M0 560 C100 530 220 580 340 552 S940 540 1140 580 S1360 540 1440 556"></path>
+<path d="M0 680 C80 640 200 700 300 664 S1000 650 1180 700 S1380 650 1440 676"></path>
+</g>
+<path d="M310 810 C360 700 410 650 427 600 C440 545 470 505 488 480 C510 450 555 418 585 400 C620 380 660 360 677 350 C695 338 710 328 720 322 C722 332 723 340 723 350 C723 368 712 385 715 400 C720 430 730 455 752 480 C790 520 830 560 893 600 C980 655 1060 730 1130 810 Z" fill="#151515"></path>
+<g fill="none" stroke="url(#w-edge)" stroke-width="3" stroke-linecap="round">
+<path d="M359 810 C400 705 440 650 455 600 C468 548 490 508 504 480 C525 450 565 420 593 400 C625 380 664 361 680 350"></path>
+<path d="M720 350 C720 368 705 385 707 400 C712 430 718 455 736 480 C770 518 810 560 865 600 C945 655 1015 730 1081 810"></path>
+</g>
+<rect y="230" width="1440" height="260" fill="url(#w-fog)"></rect>
+<g opacity="1" fill="none" stroke="url(#w-trail)" stroke-width="4" stroke-linecap="round">
+<path d="M640 748 C648 772 664 794 684 810"></path>
+<path d="M808 731 C818 760 836 790 856 810"></path>
+</g>
+<g transform="rotate(-6 720 700)">
+<ellipse cx="720" cy="741" rx="112" ry="11" fill="#000000" opacity="0.35"></ellipse>
+<rect x="618" y="690" width="34" height="50" rx="8" fill="#0B0C10" stroke="#3A3936" stroke-width="1.5"></rect>
+<rect x="788" y="690" width="34" height="50" rx="8" fill="#0B0C10" stroke="#3A3936" stroke-width="1.5"></rect>
+<rect x="686" y="626" width="68" height="46" rx="10" fill="#2B2A27"></rect>
+<path d="M650 728 L654 690 C656 676 666 668 680 666 L760 666 C774 668 784 676 786 690 L790 728 C790 734 784 738 778 738 L662 738 C656 738 650 734 650 728 Z" fill="#EDEAE3"></path>
+<rect x="664" y="702" width="22" height="5" rx="2" fill="#C93A17"></rect>
+<rect x="754" y="702" width="22" height="5" rx="2" fill="#C93A17"></rect>
+<path d="M700 606 L697 579 L716 596 Z" fill="#B07A4F"></path>
+<path d="M740 606 L743 579 L724 596 Z" fill="#B07A4F"></path>
+<circle cx="720" cy="618" r="25" fill="#B07A4F"></circle>
+<path d="M712 596 C714 604 714 610 712 616 M720 594 L720 612 M728 596 C726 604 726 610 728 616" fill="none" stroke="#8A5A3C" stroke-width="2" stroke-linecap="round"></path>
+</g>
+</svg>
