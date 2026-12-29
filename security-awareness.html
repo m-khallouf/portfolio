@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security Awareness — Mohamad Khallouf</title>
+  <meta name="description" content="Security Awareness: A full-stack platform that teaches cybersecurity through quizzes, badges and real scans of suspicious files and links. A project by Mohamad Khallouf.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (sessionStorage.getItem('sky') === 'night') document.documentElement.classList.add('night');</script>
+  <script src="js/landscape.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="sky">
+  <button class="orb" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+  <header>
+    <nav class="bar" aria-label="Main">
+      <a class="action" href="index.html">Mohamad Khallouf</a>
+      <span class="links">
+        <a class="action" href="index.html#work">Work</a>
+        <a class="action" href="about.html">About</a>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <section class="intro grid">
+        <div class="in">
+          <h1 class="lead">Security Awareness</h1>
+          <p class="lead">A full-stack platform that teaches cybersecurity through quizzes, badges and real scans of suspicious files and links.</p>
+        </div>
+        <div class="facts in" style="--d:.25s">
+          <dl class="rows">
+            <div class="row"><dt>Type</dt><dd>Full-stack web app</dd></div>
+            <div class="row"><dt>Frontend</dt><dd>SolidJS · Tailwind</dd></div>
+            <div class="row"><dt>Backend</dt><dd>Express · SQLite</dd></div>
+            <div class="row"><dt>Year</dt><dd>2025</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="action" href="https://github.com/m-khallouf/security_awareness">View on GitHub</a>
+            <button class="action pause" type="button">Pause motion</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="footage in" style="--d:.4s">
+        <div class="mat">
+          <span class="shot">
+            <img src="images/security-board.png" alt="Security Awareness leaderboard, ranking players by quiz points, average score and perfect rounds" width="800" height="480">
+            <video src="videos/security.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+          </span>
+        </div>
+      </div>
+
+      <section class="question block grid">
+        <h2 class="left lead">Security training people actually want to finish.</h2>
+        <p class="right text">Users sign in, work through interactive quizzes on malware, phishing, passwords and physical security, and earn badges and a place on the leaderboard. A scanner sends files and URLs to the VirusTotal API so the lessons meet real threats. It also supports multiple languages, theming and accessibility options.</p>
+      </section>
+
+      <div class="block grid">
+        <div class="column">
+          <figure class="pic" style="--n:0">
+            <span class="shot">
+              <img src="images/security-topics.png" alt="Quiz topics" width="800" height="480" loading="lazy">
+            </span>
+            <figcaption>Quiz topics</figcaption>
+          </figure>
+          <figure class="pic" style="--w:74%; --x:26%; --n:2">
+            <span class="shot">
+              <img src="images/security-scan.png" alt="CyberScan checks files and URLs with the VirusTotal API" width="800" height="480" loading="lazy">
+            </span>
+            <figcaption>CyberScan checks files and URLs with the VirusTotal API</figcaption>
+          </figure>
+        </div>
+        <div class="column">
+          <figure class="pic" style="--n:1">
+            <span class="shot">
+              <img src="images/security-badge.png" alt="A badge for a perfect score" width="800" height="480" loading="lazy">
+            </span>
+            <figcaption>A badge for a perfect score</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <section class="block grid">
+        <h2 class="left lead">Everything here was new to me.</h2>
+        <ul class="right pairs">
+          <li><h3>SolidJS</h3><p>Fine-grained reactivity, components and context — my first SolidJS app.</p></li>
+          <li><h3>Express APIs</h3><p>Routes, controllers and middleware for a clean REST backend.</p></li>
+          <li><h3>Authentication</h3><p>JWT-based sign-in, protected routes and input validation.</p></li>
+          <li><h3>SQLite</h3><p>Designing tables for users, quiz results, badges and scores.</p></li>
+          <li><h3>Third-party APIs</h3><p>Sending files and URLs to VirusTotal and presenting the verdict.</p></li>
+          <li><h3>i18n &amp; theming</h3><p>Multiple languages, themes and accessibility settings across the UI.</p></li>
+        </ul>
+      </section>
+
+      <section class="block grid">
+        <h2 class="left lead">Challenges</h2>
+        <ul class="right pairs">
+          <li><h3>Authentication done right</h3><p>Issuing and checking JWTs, guarding routes with middleware and keeping secrets out of the repository.</p></li>
+          <li><h3>Scanning without blocking</h3><p>File and URL scans take time; the interface had to stay responsive while waiting for VirusTotal.</p></li>
+          <li><h3>Making security fun</h3><p>Quizzes, badges and a leaderboard had to motivate without turning serious topics into a gimmick.</p></li>
+          <li><h3>Structuring a full-stack project</h3><p>Splitting client and server code so each part stays understandable as it grows.</p></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <div class="dusk" aria-hidden="true"><canvas></canvas></div>
+  <footer class="opposite">
+    <a class="next grid" href="orc-invaders.html">
+      <span class="left">
+        <span class="up">Next project</span>
+        <span class="lead"><span class="name">Orc Invaders</span></span>
+        <span class="text">What does a game engine actually do for you?</span>
+      </span>
+      <span class="picture">
+        <span class="shot">
+          <img src="images/orc-sauron.png" alt="Orc Invaders: a grey wizard faces a black-armoured boss under a burning tower" width="640" height="360" loading="lazy">
+          <video src="videos/orc.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+        </span>
+      </span>
+    </a>
+    <div class="land" data-land="end">
+      <button class="sun" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+      <canvas></canvas>
+      <div class="cat"><svg viewBox="0 0 88 42" aria-hidden="true"><path fill="currentColor" d="M7 40C2.8 35 2.6 27 8.2 21.6L8.4 11.4C8.4 9.8 10 9.3 11.1 10.4L16.4 15.6C18.6 15.1 21 15.1 23.2 15.6L28.4 10.6C29.5 9.6 31 10 31.1 11.6L31.3 16.4C37.6 9.6 46.4 5.4 56 6.6C71 8.4 82.4 20 82.8 32C82.9 36 81.8 38.6 80 40Z"/><g fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round"><path d="M77 33.6C66 38.4 50 38 38 33.4"/><path d="M12.6 27.4C14 28.7 15.8 28.7 17.2 27.4M22.4 27.4C23.8 28.7 25.6 28.7 27 27.4"/></g></svg></div>
+      <div class="last"><span>© 2026 Mohamad Khallouf</span><a class="action" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
