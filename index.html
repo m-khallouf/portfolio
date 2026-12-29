@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamad Khallouf — Developer</title>
+  <meta name="description" content="Portfolio of Mohamad Khallouf, a developer building games, web tools and experiments in AI security.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (sessionStorage.getItem('sky') === 'night') document.documentElement.classList.add('night');</script>
+  <script src="js/landscape.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+<body class="sky">
+  <header class="hero" data-land="hero">
+    <button class="sun" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+    <canvas></canvas>
+    <div class="cat"><div class="sit in" style="--d:1.7s"><svg viewBox="0 0 64 72" aria-hidden="true"><path d="M42 65.4C49 67.6 57.6 66.6 59.8 60.4C61.2 56.2 58.4 52.6 55 53.8" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/><path fill="currentColor" d="M20.6 23C17.4 28 13.4 34.4 11.6 42.4C9.6 51.4 8.6 60.4 10.6 65.4C11.3 67.2 12.8 68 14.8 68L41.2 68C43.2 68 44.7 67.2 45.4 65.4C47.4 60.4 46.4 51.4 44.4 42.4C42.6 34.4 38.6 28 35.4 23Z"/><path class="head" fill="currentColor" d="M16.4 12.6L15.5 3.5C15.4 2 16.9 1.5 17.9 2.4L24.2 8C26.6 7.4 29.4 7.4 31.8 8L38.1 2.4C39.1 1.5 40.6 2 40.5 3.5L39.6 12.6C41 15 41.2 17.8 40.2 20.6C38.4 25.8 33.6 28.4 28 28.4C22.4 28.4 17.6 25.8 15.8 20.6C14.8 17.8 15 15 16.4 12.6Z"/></svg></div></div>
+    <nav class="bar" aria-label="Main">
+      <a class="action" href="#top">Mohamad Khallouf</a>
+      <span class="links">
+        <a class="action" href="#work">Work</a>
+        <a class="action" href="about.html">About</a>
+        <a class="action" href="#contact">Contact</a>
+      </span>
+    </nav>
+    <div class="statement in" style="--d:.9s">
+      <h1 class="lead">I build <a class="link" href="shepherds-duty.html" data-moves="games">games</a>, <a class="link" href="security-awareness.html" data-moves="web">web tools</a> and experiments in <a class="link" href="adversarial-ai.html" data-moves="attack">AI security</a> — and care about how each one <b data-moves="feel">feels to use</b>.</h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="brief grid" aria-label="In brief">
+      <div class="previews left" aria-hidden="true">
+        <span class="shot preview" data-of="adv"><img src="images/adversarial-run.png" alt="" width="900" height="440" loading="lazy"></span>
+        <span class="shot preview" data-of="shep"><img src="images/shepherd-title.png" alt="" width="800" height="450" loading="lazy"></span>
+        <span class="shot preview" data-of="orc"><img src="images/orc-sauron.png" alt="" width="640" height="360" loading="lazy"></span>
+        <span class="shot preview" data-of="chat"><img src="images/chat.png" alt="" width="1154" height="724" loading="lazy"></span>
+        <span class="shot preview" data-of="sec"><img src="images/security-board.png" alt="" width="800" height="480" loading="lazy"></span>
+      </div>
+      <div>
+        <p class="text">I'm a developer who moves between game engines, web stacks and <a class="link" href="chat-server.html" data-shows="chat">plain C</a>. Lately I test how language models hold up when the input is <a class="link" href="adversarial-ai.html" data-shows="adv">designed to fool them</a>.</p>
+        <p class="text">I make games to learn — <a class="link" href="shepherds-duty.html" data-shows="shep">wolf AI in Unity</a>, <a class="link" href="orc-invaders.html" data-shows="orc">orc waves in C#</a>. Security keeps pulling me back: <a class="link" href="security-awareness.html" data-shows="sec">awareness training, threat scanning</a>, safer defaults.</p>
+        <p class="text">Off-screen: studying for <span class="exam">SC-500</span> and <span class="exam">PEN-200</span>, and reading. <a class="link" href="about.html">The longer version</a></p>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="work-title">
+        <h2>Work <span class="muted">2024–2026</span></h2>
+        <button class="action pause" type="button">Pause motion</button>
+      </div>
+      <div class="grid">
+        <div class="column">
+          <a class="tile" href="adversarial-ai.html" style="--n:0">
+            <span class="shot">
+              <img src="images/adversarial-run.png" alt="Adversarial AI dashboard running an AdvGLUE benchmark, with results streaming in live" width="900" height="440" loading="lazy">
+              <video src="videos/adversarial.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+            </span>
+            <span class="label"><span class="name">Adversarial AI</span><span class="kind">AI security, 2025–26</span></span>
+            <span class="hook">How well does a language model hold up when the input is built to trick it?</span>
+          </a>
+          <a class="tile" href="security-awareness.html" style="--w:86%; --n:4">
+            <span class="shot">
+              <img src="images/security-board.png" alt="Security Awareness leaderboard, ranking players by quiz points, average score and perfect rounds" width="800" height="480" loading="lazy">
+              <video src="videos/security.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+            </span>
+            <span class="label"><span class="name">Security Awareness</span><span class="kind">Web, 2025</span></span>
+            <span class="hook">Security training people actually want to finish.</span>
+          </a>
+          <a class="tile" href="chat-server.html" style="--w:62%; --x:20%; --n:6">
+            <span class="shot">
+              <img src="images/chat.png" alt="Chat client window: Sheldon and Leonard have joined the chat and Sheldon has written Hi!, with the list of current users on the right" width="1154" height="724" loading="lazy">
+            </span>
+            <span class="label"><span class="name">Chat Server</span><span class="kind">Systems, 2025</span></span>
+            <span class="hook">How do many people talk through one program at the same time?</span>
+          </a>
+        </div>
+        <div class="column">
+          <a class="tile" href="shepherds-duty.html" style="--n:1">
+            <span class="shot">
+              <img src="images/shepherd-title.png" alt="Shepherd's Duty title screen: a sheepdog and its flock on a hillside under a violet sky" width="800" height="450" loading="lazy">
+              <video src="videos/shepherd.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+            </span>
+            <span class="label"><span class="name">Shepherd's Duty</span><span class="kind">Game, 2026</span></span>
+            <span class="hook">Can a few simple rules make a flock feel alive?</span>
+          </a>
+          <a class="tile" href="tool-share.html" style="--n:3">
+            <span class="phones">
+              <span class="shot phone">
+                <img src="images/tool-home.png" alt="Tool Share on a phone: the home page with search and a list of tools to borrow" width="376" height="802" loading="lazy">
+                <video src="videos/tool.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+              </span>
+              <span class="shot phone">
+                <img src="images/tool-dark.png" alt="Tool Share in dark mode: the owner's view of an ad, with edit and delete" width="376" height="802" loading="lazy">
+              </span>
+            </span>
+            <span class="label"><span class="name">Tool Share</span><span class="kind">Mobile, 2024</span></span>
+            <span class="hook">Why buy a drill you'll use twice a year?</span>
+          </a>
+          <a class="tile" href="orc-invaders.html" style="--n:5">
+            <span class="shot">
+              <img src="images/orc-sauron.png" alt="Orc Invaders: a grey wizard faces a black-armoured boss under a burning tower" width="640" height="360" loading="lazy">
+              <video src="videos/orc.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+            </span>
+            <span class="label"><span class="name">Orc Invaders</span><span class="kind">Game, 2026</span></span>
+            <span class="hook">What does a game engine actually do for you?</span>
+          </a>
+          <a class="tile" href="stage-level-game.html" style="--w:84%; --x:16%; --n:7">
+            <span class="shot">
+              <img src="images/stage-lava.png" alt="Stage Level Game: the player stands on a stone block above lava, with a key to reach and a door in the corner" width="800" height="450" loading="lazy">
+              <video src="videos/stage.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+            </span>
+            <span class="label"><span class="name">Stage Level Game</span><span class="kind">Game, 2025</span></span>
+            <span class="hook">My first game — from an empty window to a playable level.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="dusk" aria-hidden="true"><canvas></canvas></div>
+  <footer class="opposite" id="contact">
+    <div class="contact grid">
+      <div class="left">
+        <h2 class="lead">Open to new work.</h2>
+        <p class="text">Have a project, a role, or a game idea that needs building? My inbox is open.</p>
+      </div>
+      <ul class="right rows">
+        <li><a class="row" href="https://github.com/m-khallouf"><span>GitHub</span><span class="link">m-khallouf</span></a></li>
+        <li><a class="row" href="https://www.linkedin.com/in/mohamad-khallouf/"><span>LinkedIn</span><span class="link">Mohamad Khallouf</span></a></li>
+      </ul>
+    </div>
+    <div class="land" data-land="end">
+      <button class="sun" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+      <canvas></canvas>
+      <div class="cat"><svg viewBox="0 0 88 42" aria-hidden="true"><path fill="currentColor" d="M7 40C2.8 35 2.6 27 8.2 21.6L8.4 11.4C8.4 9.8 10 9.3 11.1 10.4L16.4 15.6C18.6 15.1 21 15.1 23.2 15.6L28.4 10.6C29.5 9.6 31 10 31.1 11.6L31.3 16.4C37.6 9.6 46.4 5.4 56 6.6C71 8.4 82.4 20 82.8 32C82.9 36 81.8 38.6 80 40Z"/><g fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round"><path d="M77 33.6C66 38.4 50 38 38 33.4"/><path d="M12.6 27.4C14 28.7 15.8 28.7 17.2 27.4M22.4 27.4C23.8 28.7 25.6 28.7 27 27.4"/></g></svg></div>
+      <div class="last"><span>© 2026 Mohamad Khallouf</span><a class="action" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
