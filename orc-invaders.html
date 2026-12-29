@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orc Invaders — Mohamad Khallouf</title>
+  <meta name="description" content="Orc Invaders: A wave shooter built on a hand-rolled C# game framework — sprite atlases, scenes, music and boss fights. A project by Mohamad Khallouf.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (sessionStorage.getItem('sky') === 'night') document.documentElement.classList.add('night');</script>
+  <script src="js/landscape.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="sky">
+  <button class="orb" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+  <header>
+    <nav class="bar" aria-label="Main">
+      <a class="action" href="index.html">Mohamad Khallouf</a>
+      <span class="links">
+        <a class="action" href="index.html#work">Work</a>
+        <a class="action" href="about.html">About</a>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <section class="intro grid">
+        <div class="in">
+          <h1 class="lead">Orc Invaders</h1>
+          <p class="lead">A wave shooter built on a hand-rolled C# game framework — sprite atlases, scenes, music and boss fights.</p>
+        </div>
+        <div class="facts in" style="--d:.25s">
+          <dl class="rows">
+            <div class="row"><dt>Type</dt><dd>2D wave shooter</dd></div>
+            <div class="row"><dt>Framework</dt><dd>Built from scratch</dd></div>
+            <div class="row"><dt>Code</dt><dd>C#</dd></div>
+            <div class="row"><dt>Year</dt><dd>2026</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="action" href="https://github.com/m-khallouf/orc_invaders">View on GitHub</a>
+            <button class="action pause" type="button">Pause motion</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="footage in" style="--d:.4s">
+        <div class="mat">
+          <span class="shot" style="--w:860px">
+            <img src="images/orc-sauron.png" alt="Orc Invaders: a grey wizard faces a black-armoured boss under a burning tower" width="640" height="360">
+            <video src="videos/orc.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+          </span>
+        </div>
+      </div>
+
+      <section class="question block grid">
+        <h2 class="left lead">What does a game engine actually do for you?</h2>
+        <p class="right text">Instead of an engine, this game runs on its own small framework: a game loop, scenes for the menu, game, settings and game-over screens, sprite atlases read from JSON coordinates, an animation controller, box colliders, a texture cache, a music player and a language manager. Waves of enemies end in boss fights.</p>
+      </section>
+
+      <div class="block grid">
+        <div class="column">
+          <figure class="pic" style="--n:0">
+            <span class="shot">
+              <img src="images/orc-gate.png" alt="Orcs at the gate" width="640" height="360" loading="lazy">
+            </span>
+            <figcaption>Orcs at the gate</figcaption>
+          </figure>
+          <figure class="pic" style="--w:74%; --x:26%; --n:2">
+            <span class="shot">
+              <img src="images/orc-sauron.png" alt="Boss fight: Sauron" width="640" height="360" loading="lazy">
+            </span>
+            <figcaption>Boss fight: Sauron</figcaption>
+          </figure>
+        </div>
+        <div class="column">
+          <figure class="pic" style="--n:1">
+            <span class="shot">
+              <img src="images/orc-saruman.png" alt="Boss fight: Saruman" width="640" height="360" loading="lazy">
+            </span>
+            <figcaption>Boss fight: Saruman</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <section class="block grid">
+        <h2 class="left lead">Everything here was new to me.</h2>
+        <ul class="right pairs">
+          <li><h3>Game architecture</h3><p>Structuring a game from scratch: loop, scenes, entities and managers.</p></li>
+          <li><h3>Sprite animation</h3><p>Sprite sheets and atlases driven by JSON coordinates and an animation controller.</p></li>
+          <li><h3>Collision detection</h3><p>Box colliders for players, enemies and projectiles.</p></li>
+          <li><h3>Wave design</h3><p>A wave system that ramps up the pressure and ends in bosses.</p></li>
+          <li><h3>Localization</h3><p>A language manager so the UI can switch languages.</p></li>
+          <li><h3>Audio &amp; resources</h3><p>A music player, embedded resources and a texture cache.</p></li>
+        </ul>
+      </section>
+
+      <section class="block grid">
+        <h2 class="left lead">Challenges</h2>
+        <ul class="right pairs">
+          <li><h3>Building the engine first</h3><p>Before any orc could move, the loop, rendering and scene switching had to exist.</p></li>
+          <li><h3>Animation from sprite sheets</h3><p>Slicing sheets with JSON coordinates and timing frames so movement and shooting read clearly.</p></li>
+          <li><h3>Collisions at speed</h3><p>Many projectiles and enemies at once, each needing reliable hit detection.</p></li>
+          <li><h3>Pacing the waves</h3><p>Tuning enemy counts, health and boss timing so each wave feels harder but fair.</p></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <div class="dusk" aria-hidden="true"><canvas></canvas></div>
+  <footer class="opposite">
+    <a class="next grid" href="chat-server.html">
+      <span class="left">
+        <span class="up">Next project</span>
+        <span class="lead"><span class="name">Chat Server</span></span>
+        <span class="text">How do many people talk through one program at the same time?</span>
+      </span>
+      <span class="picture">
+        <span class="shot">
+          <img src="images/chat.png" alt="Chat client window: Sheldon and Leonard have joined the chat and Sheldon has written Hi!, with the list of current users on the right" width="1154" height="724" loading="lazy">
+        </span>
+      </span>
+    </a>
+    <div class="land" data-land="end">
+      <button class="sun" type="button" aria-label="Switch to night"><i class="sol"></i><i class="lun"></i></button>
+      <canvas></canvas>
+      <div class="cat"><svg viewBox="0 0 88 42" aria-hidden="true"><path fill="currentColor" d="M7 40C2.8 35 2.6 27 8.2 21.6L8.4 11.4C8.4 9.8 10 9.3 11.1 10.4L16.4 15.6C18.6 15.1 21 15.1 23.2 15.6L28.4 10.6C29.5 9.6 31 10 31.1 11.6L31.3 16.4C37.6 9.6 46.4 5.4 56 6.6C71 8.4 82.4 20 82.8 32C82.9 36 81.8 38.6 80 40Z"/><g fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round"><path d="M77 33.6C66 38.4 50 38 38 33.4"/><path d="M12.6 27.4C14 28.7 15.8 28.7 17.2 27.4M22.4 27.4C23.8 28.7 25.6 28.7 27 27.4"/></g></svg></div>
+      <div class="last"><span>© 2026 Mohamad Khallouf</span><a class="action" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
